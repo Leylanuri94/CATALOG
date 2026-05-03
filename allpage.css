@@ -60,32 +60,72 @@ main {
     align-items: center;
     width: 100%;
 
+    form {
+      display: flex;
+    }
+
     input {
       background-color: white;
       width: 300px;
-      height: 40px;
+      height: 50px;
+      color: #009999;
+      padding: 10px;
+      border: none;
+
+    }
+
+    input:focus {
+      border: 2px solid blue;
+      outline: none;
     }
 
     button {
-      background-color: rgb(6, 43, 6);
+      background-color: #009999;
       color: #fff;
+      border: none;
 
       &:hover {
         background-color: rgb(50, 15, 175);
       }
 
       width: 80px;
-      height: 40px;
+      height: 50px;
     }
   }
 
   .news {
+    padding: 1rem;
+
     .container {
 
+      .headtext {
+        display: flex;
+        justify-content: space-between;
+        margin: 1.5rem;
+
+        span {
+          color: #009999;
+
+          .specialnumber {
+            background-color: #f4f4f4;
+            padding: 10px 20px;
+            border: 1px solid #CCCCCC;
+            display: inline-block;
+          }
+        }
+      }
+
+      h2 {
+        color: #009999;
+        font-size: 2rem;
+
+      }
+
       .boxs {
+
         display: flex;
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 13px;
 
         img {
           width: 100%;
@@ -97,74 +137,125 @@ main {
       .box {
         width: calc(25% - 10px);
 
+        span {
+          opacity: 30%;
+          padding: 30px;
+        }
+
       }
     }
   }
+}
 
 
-  .pagination-container {
+.pagination-container {
+  .btn-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 150%;
+
+    p {
+      background-color: #0066cc;
+      width: 180px;
+      height: 60px;
+      text-align: center;
+      border-radius: 5px;
+      padding: 20px;
+      color: white;
+    }
+
+  }
+
+  .page-numbers {
+    a {
+      background-color: #999;
+      padding: 15px;
+      border-radius: 3px;
+      margin: 20px;
+      color: white;
+
+
+    }
+  }
+
+  .page-numbers {
+    a:hover {
+      background-color: #0066cc;
+
+    }
+
+    border-radius: 3px;
+    border-color: #999;
+
+
+  }
+
+  a.active:hover {
+    background-color: #0066cc;
+    color: white;
+    padding: 5px;
+    border-radius: 3px;
+    width: 10px;
+    height: 20px;
+
+
+  }
+}
+
+footer {
+  background-color: #EEEEEE;
+  padding: 50px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #666;
+
+  .container {
     display: flex;
     justify-content: space-between;
-
-
-
-
-    .btn-nav {
-      display: flex;
-      justify-content: space-between;
-      padding: 40px;
-      gap: 280px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 150%;
-
-      p {
-        background-color: #0066cc;
-        width: 180px;
-        height: 60px;
-        border-radius: 5px;
-        padding: 20px;
-        color: white;
-      }
-
-    }
-
-    .page-numbers {
-      a {
-        border-bottom: 10px;
-        border-radius: 3px;
-        margin: 30px;
-        color: #999;
-        border-color: #999;
-
-      }
-    }
-
-    .page-numbers {
-
-      border-color: #999;
-      border-radius: 3px;
-
-    }
-
-    a.active {
-      background-color: #0066cc;
-      color: white;
-      padding: 5px;
-      border-radius: 3px;
-      width: 10px;
-      height: 20px;
-    }
   }
 
+  .about {
+    p {
+      padding: 10px;
+
+
+    }
+
+    h3 {
+      color: #0066cc;
+      padding: 10px;
+    }
+
+    width: 400px;
+
+  }
+
+  .link {
+    width: 60%;
+    padding: 10px;
+
+    h3 {
+      padding: 10px;
+      color: #0066cc;
 
 
 
+    }
 
+    ul {
 
+      li {
+        padding: 5px;
 
+        a {
+          color: #666;
 
+        }
+      }
+    }
 
-
-
+  }
 
 }
